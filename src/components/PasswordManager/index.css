@@ -1,0 +1,142 @@
+.bg-container {
+  background-color: #9ba9eb;
+  padding: 50px;
+  min-height: 100vh;
+  font-family: roboto;
+}
+
+.header-logo {
+  width: 150px;
+}
+
+.form-container {
+  background-color: #5763a5;
+  padding: 50px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+  background-color: #454f84;
+  padding: 30px;
+  border-radius: 20px;
+  justify-content: space-between;
+}
+
+.form-title {
+  margin-bottom: 16px;
+  color: white;
+}
+.input-group {
+  display: flex;
+  background-color: white;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+.input-logo {
+  height: 40px;
+  width: 40px;
+  background-color: white;
+  border-right-width: 1px;
+  border-right-color: black;
+  border-right-style: solid;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+.add-btn-div {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.add-btn {
+  background-color: #0b69ff;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 5px;
+  width: 100px;
+}
+
+.password-manager-img {
+  width: 40%;
+}
+
+.passwords-section {
+  margin-top: 30px;
+  background-color: #5763a5;
+  padding: 50px;
+  border-radius: 10px;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.passwords-title {
+  color: white;
+}
+.search-box {
+  display: flex;
+  flex-direction: row;
+  background-color: white;
+  width: 30%;
+  border-radius: 10px;
+}
+
+.serach-box-input {
+  padding: 8px;
+  border-radius: 4px;
+  border-left: 1px solid black;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+  justify-content: flex-end;
+}
+.checkbox-input {
+  height: 20px;
+  width: 20px;
+}
+.label {
+  color: white;
+  font-weight: 900;
+}
+
+.no-passwords {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 900;
+  font-size: 36px;
+  color: white;
+}
+
+.password-items-list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  display: flex;
+}
+
+.count {
+  font-size: 26px;
+  color: white;
+}
+.no-passwords-image {
+  height: 400px;
+  width: 400px;
+}
